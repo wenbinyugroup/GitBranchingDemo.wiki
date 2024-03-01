@@ -1,9 +1,11 @@
 ## Branch Category
 * `master`: The default master branch. Source of Truth
 * `develop`: Branch for developing new features. Created from `master`.
-* `release`: Branch for releasing a new version. Created from `develop`. Merge into `master` after regression test is done.
 * `task`: Branch for developing new features. Created from `develop`. Merge into `develop` once finished.
 * `bug`:  Branch for fixing bugs. Created from `develop`. Merge into `develop` once finished.
+* `prepare`: Branch for preparing a new release. Created from `develop`. Merge into `develop` after preparation (update version, etc) is done.
+* `release`: Branch for releasing a new version. Created from `develop`. Merge into `master` after regression test is done.
+Note that `prepare` and `release` are only created during the release process by the release captain. 
 
 ## Branching Naming
 If we have a project tracking system like [JIRA](https://www.atlassian.com/software/jira), the naming format is:
